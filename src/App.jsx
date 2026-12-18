@@ -392,8 +392,16 @@ function Contact() {
           <p className="mb-4 text-xs font-bold uppercase tracking-[.25em] text-lime-300">Let's connect</p>
           <h2 className="display text-4xl font-semibold leading-tight text-white sm:text-5xl">Have a project in mind?<br />Let's talk.</h2>
           <p className="mt-5 max-w-xl leading-8 text-slate-400">I'm interested in opportunities to learn, collaborate, and contribute to meaningful web projects. Feel free to reach out.</p>
-          <a href={`mailto:${profile.email}`} className="mt-8 inline-flex items-center gap-3 rounded-full bg-lime-300 px-6 py-3 font-bold text-slate-950 transition hover:-translate-y-1 hover:bg-lime-200"><Mail size={17} /> Say hello <ArrowUpRight size={17} /></a>
-        </div>
+          <a
+            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-flex items-center gap-3 rounded-full bg-lime-300 px-6 py-3 font-bold text-slate-950 transition hover:-translate-y-1 hover:bg-lime-200"
+          >
+            <Mail size={17} />
+            Say hello
+            <ArrowUpRight size={17} />
+          </a>        </div>
       </div>
       <footer className="flex flex-col items-center justify-between gap-5 py-9 text-xs text-slate-500 sm:flex-row">
         <p>© {new Date().getFullYear()} Haridev C. Built with React & Tailwind CSS.</p>
