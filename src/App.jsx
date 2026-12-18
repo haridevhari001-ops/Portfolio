@@ -28,30 +28,30 @@ const projects = [
     github: "https://github.com/haridevhari001-ops/Redux-cart",
     demo: "https://redux-cart-p0iss3lnc-haridev.vercel.app/",
   },
- {
-  number: "02",
-  name: "Resume Builder",
-  type: "Frontend · Utility",
-  description:
-    "A responsive resume builder that allows users to create and customize professional resumes by entering personal details, education, skills, and work experience, with an option to generate and download resumes.",
-  stack: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-  accent: "from-sky-300/20 via-blue-400/5 to-transparent",
-  mark: "📄",
-  github: "https://github.com/haridevhari001-ops/rBuilder-fe", // Add repository URL
-  demo: "https://r-builder-fe.vercel.app/",   // Add live URL
-},
- {
-  number: "03",
-  name: "E-nvision",
-  type: "Frontend · UI Recreation",
-  description:
-    "An Airbnb-inspired responsive web application that recreates a travel booking interface, featuring clean layouts, intuitive navigation, and visually appealing UI components.",
-  stack: ["HTML", "CSS", "Bootstrap"],
-  accent: "from-rose-300/20 via-pink-400/5 to-transparent",
-  mark: "A",
-  github: "https://github.com/haridevhari001-ops/ENvision", // Add repository URL
-  demo: "https://e-nvision.vercel.app/",   // Add live URL
-},
+  {
+    number: "02",
+    name: "Resume Builder",
+    type: "Frontend · Utility",
+    description:
+      "A responsive resume builder that allows users to create and customize professional resumes by entering personal details, education, skills, and work experience, with an option to generate and download resumes.",
+    stack: ["HTML", "CSS", "Bootstrap", "JavaScript"],
+    accent: "from-sky-300/20 via-blue-400/5 to-transparent",
+    mark: "📄",
+    github: "https://github.com/haridevhari001-ops/rBuilder-fe", // Add repository URL
+    demo: "https://r-builder-fe.vercel.app/",   // Add live URL
+  },
+  {
+    number: "03",
+    name: "E-nvision",
+    type: "Frontend · UI Recreation",
+    description:
+      "An Airbnb-inspired responsive web application that recreates a travel booking interface, featuring clean layouts, intuitive navigation, and visually appealing UI components.",
+    stack: ["HTML", "CSS", "Bootstrap"],
+    accent: "from-rose-300/20 via-pink-400/5 to-transparent",
+    mark: "A",
+    github: "https://github.com/haridevhari001-ops/ENvision", // Add repository URL
+    demo: "https://e-nvision.vercel.app/",   // Add live URL
+  },
   {
     number: "04",
     name: "Netflix Clone Web App",
@@ -61,8 +61,44 @@ const projects = [
     stack: ["HTML", "CSS", "Bootstrap"],
     accent: "from-red-400/20 via-orange-400/5 to-transparent",
     mark: "N",
-    github: "#", // Add repository URL
-    demo: "#",   // Add live URL
+    github: "https://github.com/haridevhari001-ops/netfix-clone", // Add repository URL
+    demo: "https://netfix-clone-pink.vercel.app/",   // Add live URL
+  },
+  {
+    number: "05",
+    name: "Miniso",
+    type: "Full Stack · Notes Management",
+    description:
+      "A notes management application built with Next.js, featuring secure user authentication and personalized note creation and management with MongoDB.",
+    stack: ["Next.js", "React", "TypeScript", "MongoDB", "Mongoose", "NextAuth"],
+    accent: "from-pink-400/20 via-purple-400/5 to-transparent",
+    mark: "M",
+    github: "https://github.com/haridevhari001-ops/Minso", // Add repository URL
+    demo: "https://minso-5gvl.vercel.app/",   // Add live URL
+  },
+  {
+    number: "06",
+    name: "Miniso",
+    type: "Full Stack · Notes Management",
+    description:
+      "A notes management application built with Next.js, featuring secure user authentication and personalized note creation and management with MongoDB.",
+    stack: ["Next.js", "React", "TypeScript", "MongoDB", "Mongoose", "NextAuth"],
+    accent: "from-pink-400/20 via-purple-400/5 to-transparent",
+    mark: "M",
+    github: "https://github.com/haridevhari001-ops/Minso", // Add repository URL
+    demo: "https://minso-5gvl.vercel.app/",   // Add live URL
+  },
+  {
+    number: "06",
+    name: "AutoCare",
+    type: "Full Stack · MERN Application",
+    description:
+      "A car service and detailing platform that connects customers with service centers, allowing them to explore services, compare packages, and book appointments online.",
+    stack: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Bootstrap"],
+    accent: "from-red-400/20 via-orange-400/5 to-transparent",
+    mark: "A",
+    github: "https://github.com/haridevhari001-ops/AutoCare", // Add repository URL
+    demo: "https://auto-care-beige.vercel.app/",   // Add live URL
   },
 ];
 
@@ -264,16 +300,16 @@ function Hero() {
 
 
 
-              <span className="h-2 w-2 animate-pulse rounded-full bg-lime-300" />
+            <span className="h-2 w-2 animate-pulse rounded-full bg-lime-300" />
 
-            
 
-          
+
+
 
           </div>
 
           {/* FLOATING FOCUS BADGE */}
-      
+
         </div>
 
       </div>
