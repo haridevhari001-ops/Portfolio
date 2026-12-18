@@ -104,10 +104,10 @@ const projects = [
 
 const skillGroups = [
   { title: "Frontend", icon: MonitorSmartphone, skills: ["HTML5", "CSS3", "JavaScript", "React.js", "Next.js", "Tailwind CSS", "Bootstrap"] },
-  { title: "State & UI", icon: Layers3, skills: ["Redux Toolkit", "Responsive Design", "REST API Integration"] },
-  { title: "Backend", icon: Server, skills: ["Node.js", "Express.js"] },
-  { title: "Database", icon: Database, skills: ["MongoDB"] },
-  { title: "Tools", icon: Wrench, skills: ["Git", "GitHub", "VS Code", "Vercel", "Render"] },
+  { title: "State & UI", icon: Layers3, skills: ["Redux Toolkit", "Responsive Design", "REST API Integration", "Component-Based Architecture"] },
+  { title: "Backend", icon: Server, skills: ["Node.js", "Express.js", "RESTful API Development", "JWT Authentication", "NextAuth.js"] },
+  { title: "Database", icon: Database, skills: ["MongoDB", "Mongoose", "CRUD Operations"] },
+  { title: "Tools", icon: Wrench, skills: ["Git", "GitHub", "VS Code", "Vercel", "Render", "npm"] },
 ];
 
 function Header() {
